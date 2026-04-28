@@ -1,0 +1,15 @@
+[
+    {
+      "firstName": "Jhon",
+      "lastName": "Doe",
+      "email": "jhon.doe@gmail.com",
+      "companyName":"Test Company"
+    },
+    {
+      "firstName": "Sarah",
+      "lastName": "Miller",
+      "email": "sarahm@gmail.com",
+      "companyName":"Test1 Company"
+
+    }
+]
